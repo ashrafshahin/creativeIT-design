@@ -1326,8 +1326,18 @@
       </div>
     
     </footer>
+  
 
-    <!-- footer ends here ------ -->
+    <div class="w-full py-4">
+      <h3 class="text-center text-sm sm:text-base text-gray-400">
+        © <span id="year"></span> Creative IT Institute. All rights reserved. |
+        Powered by
+        <a href="https://ashraf-shahin.vercel.app" target="_blank" class="text-gray-200 hover:text-blue-400 transition">
+          Md Ashraf Shahin
+        </a>
+      </h3>
+    </div>
+     <!-- footer ends here -->
       <!-- <script>
         // FAQ toggle
         function toggleFaq(el) {
@@ -1345,7 +1355,7 @@
         // Initialize first FAQ icon
         document.querySelector('.faq-item.open .faq-icon').style.transform = 'rotate(180deg)';
       </script> -->
-   
+   <script>document.getElementById("year").textContent = new Date().getFullYear()</script>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
